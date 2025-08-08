@@ -49,7 +49,7 @@ const Header = () => {
         transition={{ duration: 0.7, delay: 0.6 }}
         className='max-w-2xl mx-auto text-lg text-gray-700 leading-relaxed'
       >
-        I am a Full Stack Developer from Bhopal, India, skilled in React, Node.js, Express, MongoDB, and Next.js, passionate about building scalable web apps.
+        I am a Full Stack Developer from Bhopal, India, skilled in JavaScript, TypeScript, Python, React, Next.js, Node.js, Express.js, PostgreSQL, and MongoDB, passionate about building scalable and modern web applications.
       </motion.p>
 
       {/* Buttons */}
@@ -69,7 +69,7 @@ const Header = () => {
           </motion.div>
         </Link>
 
-        <Link href='/ashish-PortFolio.pdf' download className='px-8 py-3 border border-gray-500 rounded-full hover:bg-black hover:text-white transition-all duration-300 flex items-center gap-2'>
+        <Link href='/resume_ashish.pdf' download className='px-8 py-3 border border-gray-500 rounded-full hover:bg-black hover:text-white transition-all duration-300 flex items-center gap-2'>
           My Resume 
           <motion.div 
             whileHover={{ y: -3 }} 

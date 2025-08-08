@@ -18,7 +18,7 @@ const About = () => {
         <div className='flex-1'>
           {/* About Me Text */}
           <p className='mb-10 max-w-2xl'>
-            I am a <span className='font-bold text-black'>Full Stack Developer</span> from Bhopal, India, passionate about building scalable web applications. While currently pursuing a <span className='font-bold text-black'>B.Tech in Electronics and Communication Engineering</span>, my primary focus is on full-stack development, constantly learning and refining my skills in modern web technologies. I am proficient in <span className='font-bold text-black'>React, Node.js, Express, MongoDB, and Next.js</span>, and always eager to explore new technologies. I also have a solid grasp of <span className='font-bold text-black'>data structures and algorithms</span>.
+            I am a <span className='font-bold text-black'>Full Stack Developer</span> from Bhopal, India, passionate about building scalable web applications. Currently pursuing a <span className='font-bold text-black'>Bachelor of Science in Electronics and Communication</span> at Sagar Institute of Research and Technology (2022-2026), with a primary focus on full-stack development. I am proficient in <span className='font-bold text-black'>JavaScript, TypeScript, Python, React, Next.js, Node.js, Express.js, PostgreSQL, and MongoDB</span>. I have experience with modern tools like <span className='font-bold text-black'>Prisma, NextAuth.js, Docker, Vercel, and Google APIs</span>, and I'm constantly exploring new technologies to enhance my development skills.
           </p>
 
           {/* Information List (Education, Experience, etc.) */}
@@ -38,7 +38,7 @@ const About = () => {
           </ul>
 
           {/* Tools Section */}
-          <h4 className='my-t text-gray-700'>Important Tools I Use</h4>
+          <h4 className='my-6 text-gray-700 text-lg font-semibold'>Technologies & Tools I Use</h4>
 
           <ul className='flex gap-4 mt-4 flex-wrap sm:gap-5'>
             {toolsData.map((tool, index) => (
@@ -47,6 +47,29 @@ const About = () => {
               </li>
             ))}
           </ul>
+
+          {/* Additional Skills Section */}
+          <div className='mt-8 grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl'>
+            <div className='p-4 bg-gray-50 rounded-lg'>
+              <h5 className='font-semibold text-gray-800 mb-2'>Languages</h5>
+              <p className='text-sm text-gray-600'>JavaScript, TypeScript, Python, HTML, CSS</p>
+            </div>
+            
+            <div className='p-4 bg-gray-50 rounded-lg'>
+              <h5 className='font-semibold text-gray-800 mb-2'>Frameworks & Libraries</h5>
+              <p className='text-sm text-gray-600'>React, Next.js, Node.js, Express.js, Tailwind CSS</p>
+            </div>
+            
+            <div className='p-4 bg-gray-50 rounded-lg'>
+              <h5 className='font-semibold text-gray-800 mb-2'>Databases & ORMs</h5>
+              <p className='text-sm text-gray-600'>MongoDB, PostgreSQL, Prisma, Mongoose</p>
+            </div>
+            
+            <div className='p-4 bg-gray-50 rounded-lg'>
+              <h5 className='font-semibold text-gray-800 mb-2'>Tools & Platforms</h5>
+              <p className='text-sm text-gray-600'>Git, Docker, Vercel, NextAuth, Google API, UploadThing</p>
+            </div>
+          </div>
         </div>
       </div>
     </div>

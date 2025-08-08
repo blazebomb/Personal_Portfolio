@@ -37,6 +37,7 @@ import right_arrow_bold from './right-arrow-bold.png';
 import right_arrow_bold_dark from './right-arrow-bold-dark.png';
 import github_icon from './github_icon.png';
 import linkedin_icon from './linkedin_icon.png';
+import react_icon from './react.svg';
 
 export const assets = {
     user_image,
@@ -52,6 +53,7 @@ export const assets = {
     git,
     linkedin_icon,
     mongodb,
+    react_icon,
     right_arrow_white,
     logo,
     github_icon,
@@ -82,38 +84,52 @@ export const assets = {
 
 export const workData = [
     {
-        title: 'Frendz',
-        description: 'A social platform where users can share thoughts through posts with real-time likes and comments, user authentication, and profile pages. It also supports image uploads and a delete confirmation popup.',
+        title: 'Planzee - Travel Planning App',
+        description: 'Full-stack travel planning application with trip management, location tracking, Google Maps integration, and secure GitHub OAuth authentication using NextAuth.js. Built with Next.js 15, TypeScript, PostgreSQL, and Prisma.',
         bgImage: '/work-1.png',
-        link: 'https://github.com/blazebomb/Frendz',
+        link: 'https://planzee-yr7j.vercel.app/',
+        github: 'https://github.com/blazebomb/planzee',
+        tech: 'Next.js 15, TypeScript, PostgreSQL, Prisma, NextAuth.js, Tailwind CSS'
     },
     {
-        title: 'Product Listing Site',
-        description: 'A full-stack Product Listing and Management app using Node.js, Express, MongoDB, and React with Chakra UI. Users can create, view, edit, and delete products with a clean and responsive UI.',
+        title: 'Frendz - Social Platform',
+        description: 'Real-time social platform where users can share thoughts, engage through likes and comments. Features include WebSocket integration, Clerk authentication, user profiles, and search functionality. Currently in beta.',
         bgImage: '/work-2.png',
-        link: 'https://github.com/blazebomb/product-listing-site-basic',
+        link: 'https://frendz-nu.vercel.app/',
+        github: 'https://github.com/blazebomb/Frendz',
+        tech: 'Next.js, React, Tailwind CSS, WebSockets, Clerk'
     },
     {
-        title: 'See More on GitHub',
-        description: 'Explore more of my projects and contributions on GitHub. Check out my repositories and see what I am working on!', 
-        link: 'https://github.com/blazebomb',
+        title: 'Tracksphere - Issue Tracker',
+        description: 'Full-stack issue management system with role-based access control, markdown editor, issue assignment, and status updates. Built with modern UI using Radix UI and Tailwind CSS.',
+        bgImage: '/work-3.png',
+        link: 'https://github.com/blazebomb/tracksphere',
+        github: 'https://github.com/blazebomb/tracksphere',
+        tech: 'Next.js 15, TypeScript, PostgreSQL, Prisma, NextAuth.js'
+    },
+    {
+        title: 'FrēeVoice - Voice Cloning',
+        description: 'Real-time voice cloning app using Chatterbox-TTS, enabling users to generate speech from reference audio and prompts. Deployed on Hugging Face Spaces with Gradio interface.',
+        bgImage: '/work-4.png',
+        link: 'https://huggingface.co/spaces/ashishwasfound/voice-cloning-freeAndClose',
+        tech: 'Python, Chatterbox-TTS, PyTorch, Gradio'
     }
 ];
 
 export const serviceData = [
-    { icon: assets.web_icon, title: 'Web Application', description: 'Web development is the process of building, programming...', link: '' },
-    { icon: assets.ui_icon, title: 'UI/UX Design', description: 'UI/UX design focuses on creating a seamless user experience...', link: '' },
-    { icon: assets.backend_icon, title: 'Backend Development', description: 'Building robust and scalable backend systems using Node.js, Express, and MongoDB...', link: '' },
-    { icon: assets.debug_icon, title: 'Debugging & Optimization', description: 'Identifying and fixing bugs while improving performance for a seamless user experience...', link: '' }
+    { icon: assets.web_icon, title: 'Full-Stack Web Development', description: 'Building complete web applications with React, Next.js, Node.js, and modern databases like PostgreSQL and MongoDB.', link: '' },
+    { icon: assets.ui_icon, title: 'UI/UX Design & Frontend', description: 'Creating responsive and intuitive user interfaces with React, Tailwind CSS, and modern design principles.', link: '' },
+    { icon: assets.mobile_icon, title: 'Backend Development', description: 'Developing robust APIs and server-side applications using Node.js, Express.js, Prisma, and authentication systems.', link: '' },
+    { icon: assets.code_icon, title: 'Real-time Applications', description: 'Building interactive applications with WebSocket integration, real-time features, and modern deployment strategies.', link: '' }
 ]
 
 
 export const infoList = [
-    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Languages', description: 'HTML, CSS, JavaScript React Js, Next Js, Node Js etc' },
-    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'B.Tech in Electronics and Communication Engineering, with a strong focus on Full Stack Web Development.' },
-    { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Projects', description: 'Built more than 5 projects' }
+    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Languages & Frameworks', description: 'JavaScript, TypeScript, Python, React, Next.js, Node.js, Express.js, HTML, CSS' },
+    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'Bachelor of Science in Electronics and Communication, Sagar Institute of Research and Technology, Bhopal (2022-2026)' },
+    { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Projects & Databases', description: 'Built 5+ full-stack projects using MongoDB, PostgreSQL, Prisma, Mongoose with deployment on Vercel' }
 ];
 
 export const toolsData = [
-    assets.vscode, assets.mongodb, assets.figma, assets.git
+    assets.vscode, assets.react_icon, assets.mongodb, assets.git, assets.figma
 ];

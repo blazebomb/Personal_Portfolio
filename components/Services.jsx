@@ -8,7 +8,7 @@ const Services = () => {
         <h2 className='text-center text-5xl '>My Services</h2>
 
         <p className='text-center max-w-2xl mx-auto mt-5 mb-12'>
-          As a passionate full-stack developer, I am eager to contribute to web development projects through an internship. I have hands-on experience with React, Next.js, Node.js, Express, and MongoDB, allowing me to build responsive UIs, develop REST APIs, and manage databases. I am also skilled in authentication, debugging, and optimizing performance. With a strong problem-solving mindset and willingness to learn, I am ready to collaborate and grow in a professional environment.
+          As a passionate full-stack developer, I specialize in building modern web applications using cutting-edge technologies. With hands-on experience in JavaScript, TypeScript, Python, React, Next.js, Node.js, and database management with PostgreSQL and MongoDB, I create scalable solutions with features like real-time functionality, secure authentication, and optimized performance. I am committed to delivering high-quality code and exceptional user experiences.
         </p>
 
         <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 my-10'>
