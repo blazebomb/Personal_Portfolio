@@ -1,33 +1,28 @@
-import { Geist_Mono, Outfit, Ovo } from "next/font/google";
 import "./globals.css";
 
-const outfit = Outfit({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
-const ovo = Ovo({
-  subsets: ["latin"],
-  weight: ["400"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata = {
-  title: "Portfolio-Ashish",
-  description: "",
+  title: "Ashish Kumar | Software Engineer",
+  description:
+    "Portfolio of Ashish Kumar, a software engineer focused on Java, Spring Boot, backend systems, REST APIs, React, and full-stack development.",
+  keywords: [
+    "Ashish Kumar",
+    "Software Engineer",
+    "Java Developer",
+    "Spring Boot",
+    "Full Stack Developer",
+    "Backend Developer",
+  ],
+  openGraph: {
+    title: "Ashish Kumar | Software Engineer",
+    description: "Backend systems, APIs, and full-stack products built with care.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="scroll-smooth ">
-      <body
-        className={`${outfit.className} ${ovo.className}`}
-      >
-        {children}
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
   );
 }
