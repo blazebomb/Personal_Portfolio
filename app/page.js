@@ -1,7 +1,23 @@
 import Image from "next/image";
 import profileImage from "@/assets/ashish-profile-latest.jpg";
 
+const resumeUrl = "/ashish-kumar-resume.pdf";
+
 const experience = [
+  {
+    period: "JUL 2026 - PRESENT",
+    role: "Software Engineer",
+    company: "Abrya Consulting",
+    location: "India",
+    summary:
+      "Deliver software for consulting engagements, from requirements and solution design through development, integration, testing, and release support.",
+    points: [
+      "Translate requirements for railway and metro projects into application features and validate deliverables against those requirements.",
+      "Review technical documentation from equipment manufacturers to clarify system interfaces and support communications validation.",
+      "Coordinate application changes, technical handoffs, and delivery priorities across client and engineering teams.",
+    ],
+    color: "pink",
+  },
   {
     period: "NOV 2025 - JUN 2026",
     role: "Software Development Engineer",
@@ -151,7 +167,7 @@ export default function Home() {
           <a href="#work">WORK</a>
           <a href="#contact">CONTACT</a>
         </nav>
-        <a className="header-resume" href="/ashish-kumar-resume.pdf" target="_blank">
+        <a className="header-resume" href={resumeUrl} target="_blank" rel="noreferrer">
           RESUME.PDF <Arrow />
         </a>
         <details className="mobile-menu">
@@ -161,6 +177,7 @@ export default function Home() {
             <a href="#experience">EXPERIENCE</a>
             <a href="#work">WORK</a>
             <a href="#contact">CONTACT</a>
+            <a href={resumeUrl} target="_blank" rel="noreferrer">RESUME.PDF <Arrow /></a>
           </nav>
         </details>
       </header>
@@ -175,8 +192,8 @@ export default function Home() {
           <div className="hero-intro">
             <p className="hero-index">[01]</p>
             <p>
-              I build backend systems, APIs, and full-stack products that survive real users,
-              changing requirements, and production releases.
+              I build Spring Boot APIs and React applications. At Abrya Consulting, I help deliver
+              software for railway and metro projects from requirements through release.
             </p>
           </div>
           <div className="hero-actions">
@@ -224,13 +241,13 @@ export default function Home() {
               I am a software engineer who likes owning the whole path from a database row to the screen a user clicks.
             </p>
             <p>
-              My recent work spans Java and Spring Boot services, REST APIs, microservices, React and Next.js interfaces,
-              SQL data models, authentication, production troubleshooting, and release validation. I have also built
-              secure VS Code webviews and AI-assisted developer workflows.
+              At Abrya Consulting, I turn project requirements into software features, support integration and functional
+              testing, and coordinate technical handoffs with client and engineering teams.
             </p>
             <p>
-              I care about clear code, useful tests, sensible security, and getting a feature all the way into production.
-              No inflated buzzwords. Just software that does its job.
+              My background includes Java and Spring Boot services, React and Next.js interfaces, SQL data models,
+              production troubleshooting, and release validation. I&apos;ve also built secure VS Code webviews and
+              AI-assisted developer workflows.
             </p>
             <div className="quick-facts">
               <div><span>BASED IN</span><strong>South West Delhi, India</strong></div>

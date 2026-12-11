@@ -545,6 +545,7 @@ footer a:hover::after {
 .job-card.orange .job-number { background: var(--orange); }
 .job-card.teal .job-number { background: var(--teal); }
 .job-card.yellow .job-number { background: var(--yellow); }
+.job-card.pink .job-number { background: var(--pink); }
 
 .job-meta {
   display: flex;

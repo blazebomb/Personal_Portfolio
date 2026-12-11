@@ -1,9 +1,11 @@
 import "./globals.css";
 
+const description =
+  "Ashish Kumar is a software engineer at Abrya Consulting, working on railway and metro software delivery. Explore his backend, full-stack, and developer tooling projects.";
+
 export const metadata = {
   title: "Ashish Kumar | Software Engineer",
-  description:
-    "Portfolio of Ashish Kumar, a software engineer focused on Java, Spring Boot, backend systems, REST APIs, React, and full-stack development.",
+  description,
   keywords: [
     "Ashish Kumar",
     "Software Engineer",
@@ -14,7 +16,7 @@ export const metadata = {
   ],
   openGraph: {
     title: "Ashish Kumar | Software Engineer",
-    description: "Backend systems, APIs, and full-stack products built with care.",
+    description,
     type: "website",
   },
 };
